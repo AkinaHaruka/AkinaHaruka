@@ -32,6 +32,9 @@
 
 | 项目 / Project | 简介 / Description |
 | --- | --- |
+| [MCP-Server-DHU](https://github.com/AkinaHaruka/mcp-server-dhu-jw) | 面向东华大学本科教务系统的 MCP 服务器，支持课程查询与选课相关操作。<br><br>An MCP server for Donghua University's undergraduate course management system, supporting course search and course selection operations. |
+| [ArrowCounter](https://github.com/AkinaHaruka/ArrowCounter) | 基于 Serverless 与 SMA 架构的射箭教学班计环工具，用于高效记录与统计射箭成绩。<br><br>A Serverless/SMA-based scoring tool for archery classes, designed to record and analyze archery scores efficiently. |
+| [UnCrash-ORG/ESP32_BOT](https://github.com/UnCrash-ORG/esp32_s3_central_control) | 基于 ESP32-S3 的多通道机器人控制板，可用于机器人运动控制、外设扩展与集中式管理。<br><br>A multi-channel robot control board based on the ESP32-S3, supporting robot motion control, peripheral expansion, and centralized management. |
 | [ADHD Helper Skill](https://github.com/AkinaHaruka/ADHD_Helper_SKILL) | 面向 Agent 的 ADHD 支持 Skill，通过低负担、非评判的对话，帮助处理任务启动、注意力中断、课程表与日程。<br><br>An ADHD support skill for agents, offering low-pressure, nonjudgmental help with starting tasks, interruptions, class timetables, and schedules. |
 | [OCWiki](https://github.com/AkinaHaruka/OCWiki) | 我的 OC 站。<br><br>My OC site.<br><br>[访问网站 / Visit the site](https://oc.akinachan.com/) |
 

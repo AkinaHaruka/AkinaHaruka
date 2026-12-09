@@ -64,8 +64,3 @@
 > 如果你能记住我的名字，如果你们都能记住我的名字，也许我或者“我们”，终有一天能自由地生存着。
 >
 > If you can remember my name—if all of you can remember my name—perhaps I, or “we,” will one day be able to live freely.
-
-<p align="center">
-  <a href="https://github.com/project-trans/MtF-wiki"><strong>MtF Wiki</strong></a><br>
-  <sub>一个想留在这里的链接。 / A link I want to keep here.</sub>
-</p>
